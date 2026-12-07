@@ -159,7 +159,7 @@ python3 compare_experiments.py
 
 The extension README in the zip lists every command, including PRM answer selection and the re-sampling control.
 
-## Main results (provisional, 40 test problems)
+## Main results (40 test problems)
 
 | Policy (Qwen2.5-Math-1.5B) | Correct | Extra tokens per problem |
 |---|---|---|
