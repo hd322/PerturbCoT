@@ -1,4 +1,5 @@
 # PerturbCoT
+## Final Project, CS521: Trustworthy AI Systems, Fall2026, UIUC
 
 **Deciding when to verify math answers with answer-preserving perturbations and chain-of-thought checks.**
 
